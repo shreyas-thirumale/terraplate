@@ -1,0 +1,26 @@
+{
+  "name": "terraplate",
+  "version": "1.0.0",
+  "description": "Track your UMD dining hall macros with ease",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "dev:server": "cd server && node index.js",
+    "dev:client": "cd client && npm run dev",
+    "build:client": "cd client && npm run build",
+    "start:client": "cd client && npm start",
+    "clean": "rm -rf server/node_modules client/node_modules server/package-lock.json client/package-lock.json"
+  },
+  "keywords": [
+    "umd",
+    "nutrition",
+    "macro-tracking",
+    "dining-hall",
+    "calories"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/terraplate.git"
+  }
+}
