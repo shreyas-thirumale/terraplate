@@ -1,1 +1,1 @@
-# terraplate
+# ai-companion

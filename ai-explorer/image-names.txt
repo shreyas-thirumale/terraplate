@@ -1,0 +1,35 @@
+Required Image Names for Assets.xcassets
+==========================================
+
+Copy these exact names when creating image sets in Xcode:
+
+1. turtlerock
+2. silversalmoncreek
+3. chilkoottrail
+4. stmarylake
+5. twinlake
+6. lakemcdonald
+7. charleyrivers
+8. icybay
+9. rainbowlake
+10. hiddenlake
+11. chincoteague
+12. umbagog
+
+Landmark Details:
+-----------------
+turtlerock          - Turtle Rock, Joshua Tree National Park, California
+silversalmoncreek   - Silver Salmon Creek, Lake Clark National Park, Alaska
+chilkoottrail       - Chilkoot Trail, Klondike Gold Rush NHP, Alaska
+stmarylake          - St. Mary Lake, Glacier National Park, Montana
+twinlake            - Twin Lake, Lake Clark National Park, Alaska
+lakemcdonald        - Lake McDonald, Glacier National Park, Montana
+charleyrivers       - Charley Rivers, Yukon-Charley Rivers Preserve, Alaska
+icybay              - Icy Bay, Wrangell-St. Elias National Park, Alaska
+rainbowlake         - Rainbow Lake, State Recreation Area, Alaska
+hiddenlake          - Hidden Lake, North Cascades National Park, Washington
+chincoteague        - Chincoteague, National Wildlife Refuge, Virginia
+umbagog             - Lake Umbagog, National Wildlife Refuge, New Hampshire
+
+Note: The app will work perfectly without images - it shows beautiful gradient
+fallbacks with category-specific colors and icons.
